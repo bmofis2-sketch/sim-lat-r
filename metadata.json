@@ -1,0 +1,5 @@
+{
+  "name": "LRB Deprem Simülatörü",
+  "description": "Lead Rubber Bearing (LRB) izolatörlü ve sabit tabanlı binaların deprem performansını karşılaştıran etkileşimli simülatör.",
+  "requestFramePermissions": []
+}
